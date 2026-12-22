@@ -13,15 +13,7 @@ body
     margin: 0;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-}
-
-#hero,
-#info,
-#call-to-action,
-#footer
-{
-    border: 2px solid red;
+    justify-content: flex-start;
 }
 
 ul
@@ -36,16 +28,26 @@ ul
 #hero-title,
 #header
 {
-    font-weight: 900;
+    
 }
 
 #header
 {
     display: flex;
-    border: 2px solid blue;
     justify-content: space-between;
     align-items: center;
     height: 40px;
+    padding: 10px;
+    background: #1F2937;
+    color: #F9FAF8;
+    font-size: 24px;
+}
+
+#hero-title
+{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
 }
 
 #hero-content img
@@ -53,6 +55,7 @@ ul
     width: 350px;
     height: 170px;
     border-radius: 5px;
+    flex: 0 1 auto;
 }
 
 #hero-content
@@ -62,6 +65,8 @@ ul
     justify-content: center;
     align-items: center;
     gap: 60px;
+    background: #1F2937;
+    color: white;
 }
 
 #hero-description
@@ -70,13 +75,14 @@ ul
     flex-direction: column;
     gap: 5px;
     justify-content: center;
-    border: 2px solid green;
     padding: 10px;
     flex-wrap: wrap;
     width: 500px;
+    font-size: 18px;
+    color: #E5E7EB;
 }
 
-#hero-signup
+#signup
 {
     width: 100px;
     background: blue;
@@ -88,17 +94,117 @@ ul
 #hero-paragraph,
 #hero-signup
 {
-    border: 2px solid red;
-    display: inline;
     margin: 0;
 }
 
-#hero-title
+#info
 {
-    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    background: blanchedalmond;
 }
 
-#hero-paragraph
+#info-title
 {
-    margin-top: 0;
+    font-weight: 900;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#info-cards
+{
+    /* border: 2px solid green; */
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.card
+{
+    border: 2px solid purple;
+    width: 250px;
+    height: 200px;
+    border-radius: 12px;
+    flex: 1;
+    padding: 0;
+}
+
+.card img
+{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.card-container
+{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex-wrap: wrap;
+    width: 253px;
+}
+
+#quote
+{
+    background: rgb(249, 249, 250);
+    padding: 30px 50px;
+}
+
+span#speaker
+{
+    font-weight: 700;
+}
+
+#call-to-action
+{
+    background: #3882F6;
+    padding: 30px;
+    flex: 1 0 auto;
+}
+
+#message
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    color: white;
+}
+
+#message-title
+{
+    margin: 0;
+    padding: 0;
+}
+
+#signup
+{
+    background: #3882F6;
+    border: 2px solid white;
+}
+
+.message-content
+{
+    margin: 0;
+    font-size: 10px;
+}
+
+#message-container
+{
+    /* border: 2px solid blue; */
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#footer
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1F2937;
+    height: 60px;
+    color: white;
 }
